@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="trivia.css">
+    <script>
+localStorage.setItem("score", 0);
+
+    </script>
+</head>
+<body data-next="question2.html">
+      <div id="popup" class="popup">
+  ❌Incorrect answer! Disappointed🤬
+</div>
+  <div id="popup2" class="popup2">
+  ✔Correct!! Celebrate💃💃
+</div>
+    <div class="questions">
+    <h1>Level: Easy</h1>
+    <h2>What is Fissy's height?</h2>
+    </div>
+    <div class="multi-choice">
+        <ul>
+            <li class="incorrect">5'5</li>
+             <li class="incorrect">5'4</li>
+              <li class="correct">5'7</li>
+               <li class="incorrect">5'9</li>
+        </ul>
+    </div>
+     <script src="trivia.js"></script>
+</body>
+</html>
